@@ -1,4 +1,4 @@
-[[Bild2.png]]
+[[Img1.png]]
 
 playsmf is a small, lean and generic Windows32 commandline standard midi file (SMF) player with specific features such as:
 
